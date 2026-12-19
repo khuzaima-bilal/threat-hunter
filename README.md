@@ -33,6 +33,6 @@ This gives email verification and password reset. It replaces the demo login (us
 This is a learning project. All telemetry is simulated. Authentication runs entirely in the browser (with a demo authenticator on screen), and without the Firebase setup, accounts are stored in that browser only, so it does not protect real data. A production system must enforce these checks on a server.
 
 ## Authors
-- Abdullah Ansar, BS Cyber Security, Air University Islamabad
 - Syed Khuzaima Bilal, BS Cyber Security, Air University Islamabad
+- Abdullah Ansar, BS Cyber Security, Air University Islamabad
 
