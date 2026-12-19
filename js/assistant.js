@@ -32,7 +32,7 @@ const KB=FAQ.map(f=>[f[1],f[2]]).concat([
 ['Lockout starts after 3 failures at 15 seconds and doubles each time, up to 5 minutes.','lockout duration long'],
 ['Press Ctrl K inside the console to search pages and commands. Escape closes pop-ups.','search shortcut keyboard palette ctrl'],
 ['It is built with HTML, CSS and vanilla JavaScript, with no build step.','technology tech stack built language javascript html code'],
-['Designed by Abdullah Ansar. LinkedIn: linkedin.com/in/abdullah-ansar-91485037a\nEmail: abdullahansar483@gmail.com','who made designed developer author creator contact email linkedin abdullah'],
+['Designed by Syed Khuzaima Bilal and Abdullah Ansar.\nAbdullah\'s LinkedIn: linkedin.com/in/abdullah-ansar-91485037a\nAbdullah\'s email: abdullahansar483@gmail.com','who made designed developer author creator contact email linkedin khuzaima bilal abdullah'],
 ['MITRE ATT&CK is a public knowledge base of attacker tactics (the goal) and techniques (the method).','mitre attack attck framework tactic technique']]);
 const TECH={'t1059.001':['powershell encoded','PowerShell abuse (Execution). Decode the command, check the parent process and network connections.'],
 't1136.001':['account user created 4720','New local account (Persistence). Confirm there is a ticket; disable it if not.'],
@@ -87,7 +87,7 @@ const extra=()=>{
   faq.appendChild(el('h2','','Frequently asked questions'));
   FAQ.forEach(([q,a])=>{const d=el('details');d.append(el('summary','',q),el('p','',a));faq.appendChild(d)});
   const foot=el('footer','credit');
-  foot.innerHTML='<p>Designed by Abdullah Ansar</p><a href="https://www.linkedin.com/in/abdullah-ansar-91485037a" target="_blank" rel="noopener">linkedin.com/in/abdullah-ansar-91485037a</a><a href="mailto:abdullahansar483@gmail.com">abdullahansar483@gmail.com</a>';
+  foot.innerHTML='<p>Designed by Syed Khuzaima Bilal and Abdullah Ansar</p><a href="https://www.linkedin.com/in/abdullah-ansar-91485037a" target="_blank" rel="noopener">linkedin.com/in/abdullah-ansar-91485037a</a><a href="mailto:abdullahansar483@gmail.com">abdullahansar483@gmail.com</a>';
   box.append(faq,foot);return box;
 };
 ['#auth','#app'].forEach(s=>{const host=document.querySelector(s);if(host)host.appendChild(extra())});
